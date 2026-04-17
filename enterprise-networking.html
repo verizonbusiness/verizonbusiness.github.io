@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="author" content="Verizon Business">
+<title>Enterprise Networking (SD-WAN &amp; MPLS) — Verizon Business</title>
+<meta name="description" content="Managed SD-WAN, MPLS, and broadband VPN from Verizon Business — application-aware routing, sub-second failover, and central policy control.">
+<link rel="canonical" href="https://verizonbusiness.github.io/enterprise-networking.html">
+<link rel="alternate" hreflang="en" href="https://verizonbusiness.github.io/enterprise-networking.html">
+<link rel="alternate" hreflang="x-default" href="https://verizonbusiness.github.io/enterprise-networking.html">
+
+<!-- Favicons -->
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#CD040B">
+
+<!-- OG / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Verizon Business">
+<meta property="og:title" content="Enterprise Networking — Verizon Business">
+<meta property="og:description" content="Managed SD-WAN, MPLS, and broadband VPN with sub-second failover and central policy control.">
+<meta property="og:url" content="https://verizonbusiness.github.io/enterprise-networking.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://verizonbusiness.github.io/assets/og-image.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Verizon Business enterprise SD-WAN and MPLS">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Enterprise Networking — Verizon Business">
+<meta name="twitter:description" content="Managed SD-WAN and MPLS for distributed enterprises.">
+<meta name="twitter:image" content="https://verizonbusiness.github.io/assets/og-image.webp">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+
+<!-- CSS -->
+<link rel="preload" as="style" href="assets/styles.css" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="assets/styles.css"></noscript>
+
+<!-- ═══ JSON-LD #1: Organization + WebPage + Speakable + Service ═══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://verizonbusiness.github.io/#org",
+      "name": "Verizon Business",
+      "url": "https://verizonbusiness.github.io/",
+      "logo": "https://verizonbusiness.github.io/assets/logo.webp",
+      "telephone": "+1-800-837-4966",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "One Verizon Way",
+        "addressLocality": "Basking Ridge",
+        "addressRegion": "NJ",
+        "postalCode": "07920",
+        "addressCountry": "US"
+      },
+      "hasCredential": [
+        "FCC Licensed Carrier",
+        "BBB Accredited Business",
+        "SOC 2 Type II Certified",
+        "ISO 27001 Certified",
+        "FedRAMP Ready"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://verizonbusiness.github.io/enterprise-networking.html",
+      "url": "https://verizonbusiness.github.io/enterprise-networking.html",
+      "name": "Enterprise Networking (SD-WAN & MPLS) — Verizon Business",
+      "description": "Managed SD-WAN, MPLS, and broadband VPN with application-aware routing, sub-second failover, and central policy control.",
+      "isPartOf": { "@id": "https://verizonbusiness.github.io/#website" },
+      "about": { "@id": "https://verizonbusiness.github.io/#org" },
+      "inLanguage": "en-US",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".ai-chunk", "h1", ".hero-lead"]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://verizonbusiness.github.io/index.html" },
+        { "@type": "ListItem", "position": 2, "name": "Connectivity", "item": "https://verizonbusiness.github.io/business-internet.html" },
+        { "@type": "ListItem", "position": 3, "name": "Enterprise Networking", "item": "https://verizonbusiness.github.io/enterprise-networking.html" }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Verizon Business Enterprise Networking",
+      "serviceType": "Managed SD-WAN and MPLS",
+      "provider": { "@id": "https://verizonbusiness.github.io/#org" },
+      "areaServed": { "@type": "Country", "name": "United States" },
+      "offers": {
+        "@type": "AggregateOffer",
+        "description": "Managed SD-WAN, global MPLS, broadband VPN, and NOC lifecycle management.",
+        "offeredBy": { "@id": "https://verizonbusiness.github.io/#org" }
+      }
+    }
+  ]
+}
+</script>
+
+<!-- ═══ JSON-LD #2: FAQPage ═══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is SD-WAN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Software-Defined Wide Area Network (SD-WAN) is an overlay network that separates control from data forwarding across multiple transport paths — fiber, 5G, LTE, broadband, MPLS — and steers traffic based on real-time application requirements and business policy. The result is a unified wide-area fabric that chooses the best path for every flow, fails over automatically when a path degrades, and reports on all of it from one console."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I use MPLS or SD-WAN for my business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most modern enterprises use a hybrid of both: SD-WAN is the default for cost-efficient, flexible connectivity over diverse transports; MPLS remains valuable for a subset of sites where tight latency and jitter guarantees across the WAN are non-negotiable — trading floors, SCADA control, or legacy real-time voice. Verizon Business designs hybrid networks that mix MPLS, internet, and 5G transports under one SD-WAN overlay."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many sites can Verizon Business manage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Verizon Business Managed SD-WAN routinely supports enterprises from 2 to 5,000+ sites in a single fabric. The platform scales by adding regional orchestrators and does not require a proportional increase in internal headcount as the site count grows. Multi-national deployments are supported across 150+ countries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How fast is failover between transports?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SD-WAN edge appliances continuously probe each transport for latency, jitter, and loss. When a path degrades beyond the configured threshold, traffic shifts to a better-performing transport in under one second. Voice and video calls are preserved without re-registration or dropped sessions in most scenarios."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What visibility tools are included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every Verizon Business SD-WAN deployment includes a cloud-hosted dashboard with real-time link quality, application throughput, security events, and configuration change history for every site. NetFlow and application analytics feeds are exportable to your SIEM or observability platform. The same data powers the NOC's proactive monitoring and alerting."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- ═══ JSON-LD #3: HowTo ═══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How Verizon Business Manages Your Enterprise Network",
+  "description": "Five phases of a managed SD-WAN or MPLS engagement with Verizon Business.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Discovery and requirements",
+      "text": "Verizon Business network architects inventory your sites, application portfolio, and compliance posture. Current-state latency, throughput, and failure modes are documented as a baseline."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Design and policy authoring",
+      "text": "A target SD-WAN or hybrid design is produced with transport selection, topology, segmentation zones, and application policies. Security integration points — firewalls, SASE, SIEM — are mapped."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Staged rollout",
+      "text": "Edge appliances are pre-staged, shipped, and activated site-by-site with zero-touch provisioning. A pilot group validates the design before full fleet rollout. Rollback playbooks accompany every wave."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "24/7 NOC operations",
+      "text": "The Verizon Business Network Operations Center watches every site in real time. Incidents are triaged, contained, and resolved against SLA targets; routine change management runs through a ticketed workflow."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Continuous optimization",
+      "text": "Quarterly reviews evaluate policy effectiveness, capacity headroom, security posture, and cost. Application policies and transport mix are tuned against observed usage patterns."
+    }
+  ]
+}
+</script>
+
+<!-- ═══ JSON-LD #4: WebSite ═══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://verizonbusiness.github.io/#website",
+  "url": "https://verizonbusiness.github.io/",
+  "name": "Verizon Business",
+  "publisher": { "@id": "https://verizonbusiness.github.io/#org" },
+  "inLanguage": "en-US"
+}
+</script>
+</head>
+
+<body>
+
+<!-- ══ TOP BAR ══════════════════════════════════════════════════════════ -->
+<div class="top-bar">
+  <div class="container top-bar-inner">
+    <span class="top-bar-badge">Network status: All systems operational</span>
+    <div>
+      <a href="tel:+18008374966">📞 1-800-837-4966</a>
+      <a href="login.html">Sign In</a>
+      <a href="contact-us.html">Get a Quote</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══ HEADER ══════════════════════════════════════════════════════════ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="site-logo">
+      <img src="assets/logo.webp" alt="Verizon Business logo" width="140" height="38">
+    </a>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+      <div class="nav-item">
+        <a href="business-internet.html" class="nav-link">Connectivity <span class="nav-link-caret">▾</span></a>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>Internet</h4>
+            <a href="business-internet.html">Business Internet <small>Fiber &amp; 5G FWA</small></a>
+            <a href="5g-business.html">5G Solutions <small>Ultra Wideband &amp; Private 5G</small></a>
+          </div>
+          <div class="mega-col">
+            <h4>Networking</h4>
+            <a href="enterprise-networking.html">Enterprise Networking <small>SD-WAN &amp; MPLS</small></a>
+            <a href="cloud-solutions.html">Cloud Solutions <small>Managed &amp; Hybrid</small></a>
+          </div>
+          <div class="mega-col">
+            <h4>Communications</h4>
+            <a href="unified-communications.html">Unified Communications <small>Voice · Video · UCaaS</small></a>
+            <a href="cybersecurity.html">Cybersecurity <small>SOC &amp; Zero-Trust</small></a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="about.html" class="nav-link">Company <span class="nav-link-caret">▾</span></a>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>About</h4>
+            <a href="about.html">About Verizon Business</a>
+            <a href="expert-profile.html">Leadership &amp; Experts</a>
+          </div>
+          <div class="mega-col">
+            <h4>Resources</h4>
+            <a href="help-centre.html">Help Centre</a>
+            <a href="security.html">Security &amp; Compliance</a>
+          </div>
+          <div class="mega-col">
+            <h4>Support</h4>
+            <a href="contact-us.html">Contact Us</a>
+            <a href="login.html">Account Login</a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item"><a href="help-centre.html" class="nav-link">Help</a></div>
+      <div class="nav-item"><a href="contact-us.html" class="nav-link">Contact</a></div>
+      <a href="login.html" class="btn btn-header">Sign In</a>
+    </nav>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ══ MOBILE NAV ══════════════════════════════════════════════════════ -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <div class="mobile-nav-group">
+    <span>Connectivity</span>
+    <a href="business-internet.html">Business Internet</a>
+    <a href="5g-business.html">5G Solutions</a>
+    <a href="enterprise-networking.html">Enterprise Networking</a>
+  </div>
+  <div class="mobile-nav-group">
+    <span>Services</span>
+    <a href="unified-communications.html">Unified Communications</a>
+    <a href="cloud-solutions.html">Cloud Solutions</a>
+    <a href="cybersecurity.html">Cybersecurity</a>
+  </div>
+  <div class="mobile-nav-group">
+    <span>Company</span>
+    <a href="about.html">About Us</a>
+    <a href="expert-profile.html">Leadership &amp; Experts</a>
+    <a href="help-centre.html">Help Centre</a>
+    <a href="security.html">Security &amp; Compliance</a>
+    <a href="contact-us.html">Contact Us</a>
+  </div>
+  <a href="login.html" class="btn btn-primary mt-4">Sign In to Verizon Business</a>
+</nav>
+
+<!-- ══ PAGE HERO ═══════════════════════════════════════════════════════ -->
+<section class="page-hero">
+  <div class="container">
+    <p class="section-label">Connectivity · Enterprise Networking</p>
+    <h1>Verizon Business Enterprise Networking — one fabric for every site you run.</h1>
+    <p class="hero-lead">Branches, headquarters, factories, warehouses, stores, home offices — the modern enterprise network stretches across all of them, and the operations team supporting it is usually smaller than ever. Verizon Business Managed SD-WAN and MPLS give you one policy, one dashboard, and one 24/7 NOC watching every link in real time.</p>
+    <div class="hero-cta">
+      <a href="contact-us.html" class="btn btn-primary btn-lg">Design My Network</a>
+      <a href="business-internet.html" class="btn btn-outline-white btn-lg">Internet Plans</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ AI SUMMARY ══════════════════════════════════════════════════════ -->
+<section class="section-sm">
+  <div class="container content-wrap">
+    <div class="ai-chunk">
+      <p class="ai-chunk-title">Managed SD-WAN &amp; MPLS for Distributed Enterprise</p>
+      <p>Verizon Business Enterprise Networking combines Software-Defined WAN, Multiprotocol Label Switching, and broadband VPN into one managed fabric for distributed organizations. SD-WAN edge appliances run application-aware routing across fiber, 5G, LTE, and broadband transports with sub-second failover and central policy control. MPLS remains available where strict latency and jitter guarantees are non-negotiable, and hybrid designs that mix both are the most common outcome. A cloud-hosted dashboard gives real-time visibility across every site. The Verizon Business 24/7 Network Operations Center handles proactive monitoring, incident response, and change management against contractual SLAs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SD-WAN VS MPLS VS BROADBAND VPN ═════════════════════════════════ -->
+<section class="section">
+  <div class="container content-wrap">
+    <div class="section-head">
+      <p class="section-label">The Three Wide-Area Patterns</p>
+      <h2 class="section-title">SD-WAN versus MPLS versus broadband VPN — why the choice usually is not binary.</h2>
+    </div>
+    <p>Three wide-area patterns dominate enterprise networks today, and most real designs combine at least two. Understanding the distinct strengths of each is the starting point for any credible network design.</p>
+    <p><strong>MPLS</strong> is a private WAN service that predates SD-WAN by a couple of decades. Traffic rides on a carrier-operated label-switched backbone with guaranteed latency, jitter, and packet loss envelopes. The trade-off is cost, slower turn-up at new sites, and limited application awareness — the network moves packets well but does not natively understand what the packets belong to.</p>
+    <p><strong>SD-WAN</strong> is an overlay network. Edge appliances at each site build encrypted tunnels across any available transport — fiber, cable, 5G, LTE, satellite, even MPLS — and a central controller directs traffic based on application policy and real-time path quality. SD-WAN is cheaper, faster to deploy, and application-aware, but depends on the underlay transports for its quality envelope.</p>
+    <p><strong>Broadband VPN</strong> is the legacy low-cost option: a software client or small appliance building IPsec tunnels over commodity internet. It is fine for a handful of remote workers or low-value branches, but lacks the centralized policy, orchestration, and service-level enforcement that define SD-WAN.</p>
+    <p>The modern answer for most enterprises is SD-WAN as the default overlay, with MPLS retained at a subset of sites where guaranteed WAN performance is legally or operationally required, and broadband VPN reserved for truly light-touch use cases. Verizon Business designs and runs all three, and the most common production outcome is a hybrid.</p>
+  </div>
+</section>
+
+<!-- ══ APPLICATION-AWARE ROUTING ═══════════════════════════════════════ -->
+<section class="section section-light">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-label">Application-Aware Routing</p>
+      <h2 class="section-title">The network chooses the right path for every flow.</h2>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Real-time path quality probes</h3>
+        <p>Edge appliances continuously measure latency, jitter, and packet loss on every configured transport. Quality data streams back to the central controller and drives dynamic path selection on a per-flow basis — Teams voice on one transport, backup traffic on another, all decided in real time.</p>
+      </div>
+      <div class="card">
+        <h3>Policy in business terms, not CLI</h3>
+        <p>Policies are authored in business language: "Voice prefers fiber, fails over to 5G, never uses LTE." The controller translates those intent statements into the thousands of route and quality-of-service configurations required on each device. Fewer misconfigurations, faster changes.</p>
+      </div>
+      <div class="card">
+        <h3>Application fingerprinting</h3>
+        <p>Deep packet inspection and cloud-service fingerprinting identify applications the moment they appear on the network — Salesforce, Microsoft 365, Zoom, custom SaaS — without manual rule maintenance as endpoints change IPs.</p>
+      </div>
+      <div class="card">
+        <h3>Segmentation by default</h3>
+        <p>Traffic classes are kept in distinct virtual routing instances from the moment they leave the host, all the way across the wide area. Guest Wi-Fi, production servers, payment terminals, and IoT sensors share no common broadcast domain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SUB-SECOND FAILOVER ═════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container content-wrap">
+    <div class="section-head">
+      <p class="section-label">Sub-Second Failover</p>
+      <h2 class="section-title">The difference between a blip and a broken call.</h2>
+    </div>
+    <p>When a transport degrades, the question is not whether failover happens — it is how fast and how invisibly. Verizon Business SD-WAN aims for failover times measured in hundreds of milliseconds, below the human-perceptible threshold for voice and video. Calls stay connected. SaaS sessions do not re-authenticate. Payment terminals do not time out mid-transaction.</p>
+    <p>Hitting that number requires three things working together. First, the edge appliance must detect the degradation quickly — high-frequency probing, not slow heartbeats. Second, alternative transports must already be warm, with BGP sessions and IPsec tunnels preestablished so there is no cold-start delay. Third, the application policy must be explicit about the acceptable fallback ordering for each traffic class. Verizon Business ships these settings tuned for real production workloads, not the vendor defaults.</p>
+  </div>
+</section>
+
+<!-- ══ CENTRAL POLICY & VISIBILITY ═════════════════════════════════════ -->
+<section class="section section-light">
+  <div class="container content-wrap">
+    <div class="section-head">
+      <p class="section-label">Central Policy &amp; Visibility</p>
+      <h2 class="section-title">One dashboard for the whole fabric.</h2>
+    </div>
+    <p>The cloud-hosted Verizon Business dashboard is the single pane of glass for your entire SD-WAN or hybrid network. Real-time link quality per site, application-level throughput graphs, security events, configuration change history, and ticket status are all in one place. You can drill from a headline "a site is slow" down to the specific voice stream, the specific transport, and the specific loss rate in about three clicks.</p>
+    <p>The same data is exportable. NetFlow and IPFIX feeds flow into your SIEM or observability platform, configuration events drop into your change-management tool, and an API exposes the full inventory for your CMDB. The network stops being a black box and becomes a data source your other operational tools can reason about.</p>
+  </div>
+</section>
+
+<!-- ══ IMGTEXT ═════════════════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="imgtext-block">
+      <div class="imgtext-content">
+        <p class="section-label">Cloud Breakout</p>
+        <h2>Backhauling every SaaS packet to HQ was the wrong answer.</h2>
+        <p>A decade ago, sending every branch's internet-bound traffic back to headquarters made sense: one security stack, one audit point, one outbound egress. That design collapses the moment half your applications are SaaS. Traffic should take the shortest path to its destination, inspected by a security stack that lives closer to the user. Verizon Business SD-WAN with integrated SASE breakout gives you direct, policy-controlled egress at every site — with the same security posture as HQ, enforced closer to where the packets actually live.</p>
+        <ul class="imgtext-features">
+          <li>Direct internet breakout per site with consistent policy</li>
+          <li>SASE integration for inline inspection and zero-trust access</li>
+          <li>DNS security baked into the forwarding fabric</li>
+          <li>Cloud on-ramp peering with major hyperscalers and SaaS providers</li>
+        </ul>
+        <a href="cybersecurity.html" class="btn btn-outline">See Cybersecurity</a>
+      </div>
+      <div class="imgtext-img">
+        <img src="assets/feature-3.webp" alt="Network engineer reviewing SD-WAN topology and cloud breakout policy on a multi-monitor operations workstation" width="600" height="400" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ NOC & LIFECYCLE ═════════════════════════════════════════════════ -->
+<section class="section section-light">
+  <div class="container content-wrap">
+    <div class="section-head">
+      <p class="section-label">NOC &amp; Lifecycle Management</p>
+      <h2 class="section-title">Someone is always watching, so you do not have to.</h2>
+    </div>
+    <p>The Verizon Business Network Operations Center runs around the clock, staffed by engineers who carry certifications across the major SD-WAN and MPLS platforms. Every customer site streams telemetry into the NOC's monitoring stack, where correlation rules separate cosmetic blips from real incidents. When something real happens, the NOC opens a ticket and begins triage before your on-call phone rings.</p>
+    <p>Lifecycle management extends beyond firefighting. Verizon Business handles firmware updates, configuration drift remediation, and security patching against a published maintenance calendar. Quarterly reviews evaluate policy effectiveness, capacity headroom, and cost against observed usage — the network is tuned over time, not just installed and forgotten.</p>
+    <div class="stats-grid" style="margin-top:28px;">
+      <div class="stat-card">
+        <div class="stat-number">24/7</div>
+        <div class="stat-label">Network Operations Center coverage across all US customers</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">&lt;15 min</div>
+        <div class="stat-label">Proactive notification from initial detection of customer-impacting degradation</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">99.99%</div>
+        <div class="stat-label">Fabric-level availability target on managed SD-WAN deployments</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">5,000+</div>
+        <div class="stat-label">Maximum sites per managed SD-WAN fabric</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ COMPARISON TABLE ════════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-label">Architecture Comparison</p>
+      <h2 class="section-title">SD-WAN versus MPLS versus broadband VPN — side by side.</h2>
+    </div>
+    <div class="data-table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Attribute</th>
+            <th>SD-WAN</th>
+            <th>MPLS</th>
+            <th>Broadband VPN</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cost model</td>
+            <td>Moderate; leverages commodity broadband</td>
+            <td>Premium; dedicated carrier backbone</td>
+            <td>Low; rides public internet</td>
+          </tr>
+          <tr>
+            <td>Performance guarantees</td>
+            <td>Depends on underlay; policy-steered</td>
+            <td>Guaranteed latency, jitter, and loss envelope</td>
+            <td>Best-effort, no guarantees</td>
+          </tr>
+          <tr>
+            <td>Application awareness</td>
+            <td class="check">✔ Native</td>
+            <td>Limited; requires overlay</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>Failover behavior</td>
+            <td>Sub-second, policy-driven</td>
+            <td>Protocol-driven (seconds)</td>
+            <td>Manual or BGP reconvergence</td>
+          </tr>
+          <tr>
+            <td>Cloud breakout</td>
+            <td class="check">✔ Per-site direct egress</td>
+            <td>Typically backhauled</td>
+            <td>Possible but uncontrolled</td>
+          </tr>
+          <tr>
+            <td>Encryption</td>
+            <td class="check">✔ End-to-end, default</td>
+            <td>Private backbone (optional IPsec)</td>
+            <td class="check">✔ IPsec</td>
+          </tr>
+          <tr>
+            <td>Management</td>
+            <td>Central dashboard, intent-based</td>
+            <td>Carrier portal + per-device CLI</td>
+            <td>Per-device, limited central view</td>
+          </tr>
+          <tr>
+            <td>Scalability</td>
+            <td>Thousands of sites in one fabric</td>
+            <td>Scales but slower turn-up</td>
+            <td>Limited by central concentrator</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted" style="margin-top:14px;">Business broadband availability and performance data for the US is aggregated by the <a href="https://www.fcc.gov/general/broadband-deployment-data-fcc-form-477" rel="nofollow" target="_blank" rel="noopener">FCC Broadband Deployment data program</a>.</p>
+  </div>
+</section>
+
+<!-- ══ HOW WE MANAGE ═══════════════════════════════════════════════════ -->
+<section class="section section-light">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-label">Engagement Model</p>
+      <h2 class="section-title">How Verizon Business manages your enterprise network.</h2>
+    </div>
+    <div class="howto-steps">
+      <div class="howto-step">
+        <div class="howto-step-num">1</div>
+        <h3>Discovery and requirements</h3>
+        <p>Architects inventory your sites, application portfolio, and compliance posture. Current-state latency, throughput, and failure modes are measured as a baseline.</p>
+      </div>
+      <div class="howto-step">
+        <div class="howto-step-num">2</div>
+        <h3>Design and policy authoring</h3>
+        <p>A target SD-WAN or hybrid design is produced with transport selection, segmentation zones, and application policies. Security integration points are mapped to your existing stack.</p>
+      </div>
+      <div class="howto-step">
+        <div class="howto-step-num">3</div>
+        <h3>Staged rollout</h3>
+        <p>Edge appliances are pre-staged, shipped, and activated via zero-touch provisioning. A pilot validates the design before full fleet rollout. Rollback playbooks accompany every wave.</p>
+      </div>
+      <div class="howto-step">
+        <div class="howto-step-num">4</div>
+        <h3>24/7 NOC operations</h3>
+        <p>The NOC watches every site in real time. Incidents are triaged and resolved against SLA; routine change management runs through a ticketed workflow.</p>
+      </div>
+      <div class="howto-step">
+        <div class="howto-step-num">5</div>
+        <h3>Continuous optimization</h3>
+        <p>Quarterly reviews evaluate policy effectiveness, capacity headroom, security posture, and cost. Application policies and transport mix are tuned against observed usage patterns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA BLOCK ═══════════════════════════════════════════════════════ -->
+<section class="cta-block">
+  <div class="container">
+    <h2>Map your network against a better design.</h2>
+    <p>Send your current site list and circuit inventory. A Verizon Business architect will return a target-state design proposal with estimated TCO, risk reduction, and rollout timeline — typically within two weeks.</p>
+    <div class="cta-buttons">
+      <a href="contact-us.html" class="btn btn-white btn-lg">Request a Design Review</a>
+      <a href="verizon-business-login.html" class="btn btn-outline-white btn-lg">Existing Customer Login</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ═════════════════════════════════════════════════════════════ -->
+<section class="section section-light">
+  <div class="container content-wrap">
+    <div class="section-head center">
+      <p class="section-label">FAQ</p>
+      <h2 class="section-title">Enterprise Networking — common questions.</h2>
+    </div>
+    <div class="faq-list">
+      <details class="accordion-item">
+        <summary>What is SD-WAN?</summary>
+        <div class="accordion-body">Software-Defined Wide Area Network (SD-WAN) is an overlay that separates control from data forwarding across multiple transports — fiber, 5G, LTE, broadband, MPLS — and steers traffic based on real-time application needs and business policy. The result is a unified fabric that chooses the best path for every flow, fails over automatically, and reports on all of it from one console. See our <a href="business-internet.html">Business Internet</a> page for underlay transport options.</div>
+      </details>
+      <details class="accordion-item">
+        <summary>Should I use MPLS or SD-WAN for my business?</summary>
+        <div class="accordion-body">Most modern enterprises use both. SD-WAN is the default for cost-efficient, flexible connectivity over diverse transports. MPLS is retained at sites where tight latency and jitter guarantees across the WAN are non-negotiable — trading floors, SCADA control, legacy real-time voice. Verizon Business designs hybrid networks that mix MPLS, internet, and <a href="5g-business.html">5G</a> transports under one SD-WAN overlay.</div>
+      </details>
+      <details class="accordion-item">
+        <summary>How many sites can Verizon Business manage?</summary>
+        <div class="accordion-body">Managed SD-WAN routinely supports enterprises from 2 to 5,000+ sites in a single fabric. The platform scales by adding regional orchestrators and does not demand a proportional increase in internal headcount as the site count grows. Multi-national deployments are supported across 150+ countries.</div>
+      </details>
+      <details class="accordion-item">
+        <summary>How fast is failover between transports?</summary>
+        <div class="accordion-body">Edge appliances continuously probe each transport for latency, jitter, and loss. When a path degrades beyond the configured threshold, traffic shifts to a better-performing transport in under one second. Voice and video calls are preserved without re-registration or dropped sessions in most scenarios. See <a href="unified-communications.html">Unified Communications</a> for real-time workload details.</div>
+      </details>
+      <details class="accordion-item">
+        <summary>What visibility tools are included?</summary>
+        <div class="accordion-body">Every SD-WAN deployment includes a cloud-hosted dashboard with real-time link quality, application throughput, security events, and configuration change history per site. NetFlow and application analytics feeds are exportable to your SIEM or observability stack. The same data powers the NOC's proactive monitoring and alerting — full detail on our <a href="security.html">Security &amp; Compliance</a> page.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ══ RELATED SERVICES ════════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <p class="section-label">Related Services</p>
+      <h2 class="section-title">Explore the rest of the Verizon Business portfolio.</h2>
+    </div>
+    <div class="quick-grid">
+      <a href="business-internet.html" class="quick-card">
+        <div class="quick-card-icon">🌐</div>
+        <h4>Business Internet</h4>
+        <p>Fiber, 5G FWA, and Dedicated Internet Access for SD-WAN underlay.</p>
+      </a>
+      <a href="5g-business.html" class="quick-card">
+        <div class="quick-card-icon">📡</div>
+        <h4>5G Solutions</h4>
+        <p>Ultra Wideband and Private 5G as diverse WAN transports.</p>
+      </a>
+      <a href="unified-communications.html" class="quick-card">
+        <div class="quick-card-icon">📞</div>
+        <h4>Unified Communications</h4>
+        <p>Voice, video, and contact center riding the SD-WAN fabric.</p>
+      </a>
+      <a href="cloud-solutions.html" class="quick-card">
+        <div class="quick-card-icon">☁️</div>
+        <h4>Cloud Solutions</h4>
+        <p>Direct on-ramps to AWS, Azure, and Google Cloud.</p>
+      </a>
+      <a href="cybersecurity.html" class="quick-card">
+        <div class="quick-card-icon">🛡️</div>
+        <h4>Cybersecurity</h4>
+        <p>SASE integration, zero-trust, and managed threat response.</p>
+      </a>
+      <a href="security.html" class="quick-card">
+        <div class="quick-card-icon">📘</div>
+        <h4>Security &amp; Compliance</h4>
+        <p>SOC 2, ISO 27001, FedRAMP Ready, HIPAA-aligned controls.</p>
+      </a>
+      <a href="contact-us.html" class="quick-card">
+        <div class="quick-card-icon">💬</div>
+        <h4>Contact Sales</h4>
+        <p>Scope a network engagement with an enterprise architect.</p>
+      </a>
+      <a href="verizon-business-login.html" class="quick-card">
+        <div class="quick-card-icon">🔐</div>
+        <h4>Account Login Help</h4>
+        <p>My Verizon Business sign-in troubleshooting.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ REGULATORY LINKS ════════════════════════════════════════════════ -->
+<section class="section-sm">
+  <div class="container content-wrap">
+    <p class="muted">US business broadband deployment is tracked through the <a href="https://www.fcc.gov/general/broadband-deployment-data-fcc-form-477" rel="nofollow" target="_blank" rel="noopener">FCC Broadband Deployment data program</a>. Foundational enterprise network security practices are published in the <a href="https://www.cisa.gov/resources-tools/resources/secure-cloud-business-applications-scuba-project" rel="nofollow" target="_blank" rel="noopener">CISA Secure Cloud Business Applications (SCuBA) project</a>.</p>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Verizon <span>Business</span></div>
+        <p class="footer-tagline">Enterprise connectivity, communications, cloud, and cybersecurity for American organizations that operate at scale.</p>
+        <div class="footer-contact">
+          <a href="tel:+18008374966">Sales: 1-800-837-4966</a>
+          <a href="tel:+18008374999">Support: 1-800-837-4999</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Connectivity</h4>
+        <ul>
+          <li><a href="business-internet.html">Business Internet</a></li>
+          <li><a href="5g-business.html">5G Solutions</a></li>
+          <li><a href="enterprise-networking.html">Enterprise Networking</a></li>
+          <li><a href="cloud-solutions.html">Cloud Solutions</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="unified-communications.html">Unified Communications</a></li>
+          <li><a href="cybersecurity.html">Cybersecurity</a></li>
+          <li><a href="security.html">Security &amp; Compliance</a></li>
+          <li><a href="help-centre.html">Help Centre</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="expert-profile.html">Leadership &amp; Experts</a></li>
+          <li><a href="contact-us.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="login.html">Account Login</a></li>
+          <li><a href="verizon-business-login.html">Login Help</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+        <div class="footer-badges" style="margin-top:18px;">
+          <div class="footer-badge">FCC</div>
+          <div class="footer-badge">BBB</div>
+          <div class="footer-badge">SOC 2</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Verizon Business. All rights reserved. Service availability varies by location.</p>
+      <div class="footer-legal-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="help-centre.html">Help Centre</a>
+        <a href="contact-us.html">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('hamburgerBtn');
+  var nav = document.getElementById('mobileNav');
+  btn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ nav.classList.remove('open'); btn.setAttribute('aria-expanded','false'); });
+  });
+  document.querySelectorAll('.nav-item').forEach(function(item){
+    item.addEventListener('mouseenter', function(){ var m = item.querySelector('.mega-menu'); if(m) m.style.display='grid'; });
+    item.addEventListener('mouseleave', function(){ var m = item.querySelector('.mega-menu'); if(m) m.style.display=''; });
+  });
+})();
+</script>
+</body>
+</html>
